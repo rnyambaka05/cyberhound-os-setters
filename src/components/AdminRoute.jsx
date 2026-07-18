@@ -1,0 +1,1 @@
+import{Navigate,Outlet}from"react-router-dom";import{useAuth}from"../context/AuthContext";export default function AdminRoute(){return useAuth().profile?.role==="admin"?<Outlet/>:<Navigate to="/dashboard" replace/>}

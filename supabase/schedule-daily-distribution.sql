@@ -1,0 +1,13 @@
+-- REFERENCE ONLY
+-- The live project already has a Supabase Dashboard Cron job.
+-- Recommended dashboard settings:
+-- Name: daily-lead-distribution
+-- Type: Supabase Edge Function
+-- Function: daily-lead-distribution
+-- Method: POST
+-- Body: {}
+-- Timeout: 5000 milliseconds
+-- CDT schedule (8:00 AM): 0 13 * * *
+-- CST schedule (8:00 AM): 0 14 * * *
+--
+-- Supabase secrets, project keys, and API keys are intentionally not stored here.
